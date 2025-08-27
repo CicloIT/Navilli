@@ -1,0 +1,6 @@
+ERS.docx
+node_modules
+*.xlsx
+schema.sql
+*.pdf
+/supabase
